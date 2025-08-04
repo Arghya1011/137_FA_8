@@ -33,16 +33,16 @@ class DigitalIDCard extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: <Widget>[
               const SizedBox(height: 20),
-              CircleAvatar(
+              const CircleAvatar(
                 radius: 40,
-                backgroundImage: AssetImage('MyIMAGE/1754141929765[1].jpg'),
+                backgroundImage: AssetImage('assets/image.jpg'),
               ),
-              const SizedBox(height: 10),
+              const SizedBox(height: 20),
               const Text(
                 'Neon Das Argha',
-                style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
               ),
-              const SizedBox(height: 4),
+              const SizedBox(height: 6),
               const Text(
                 'Batch: 61, Department of CSE',
                 style: TextStyle(color: Colors.grey),
@@ -59,13 +59,14 @@ class DigitalIDCard extends StatelessWidget {
               ),
               const ListTile(
                 leading: Icon(Icons.add_call),
-                title: Text('Phone : +8801894896522'),
+                title: Text('Phone: ++8801894896522'),
               ),
-              const SizedBox(height: 10),
+              const SizedBox(height: 20),
             ],
           ),
         ),
       ),
+
     );
   }
 }
